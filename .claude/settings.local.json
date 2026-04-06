@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(source venv/bin/activate)",
+      "Bash(python -c \"import flask; print\\(flask.__version__\\)\")",
+      "Bash(ls /Users/170syed/Downloads/EMS/employee-management-system/backend/venv/bin/python*)",
+      "Bash(/Users/170syed/Downloads/EMS/employee-management-system/backend/venv/bin/python3.9 -c \"import flask; print\\(flask.__version__\\)\")",
+      "Bash(/opt/homebrew/bin/node --version)",
+      "Bash(/opt/homebrew/bin/node /opt/homebrew/lib/node_modules/npm/bin/npm-cli.js install)",
+      "Bash(export PATH=\"/opt/homebrew/bin:$PATH\")",
+      "Bash(npm install:*)",
+      "Bash(curl -s http://127.0.0.1:5000/roles)",
+      "Bash(python3 -m json.tool)",
+      "Bash(curl -s http://127.0.0.1:5000/change-password -X POST -H \"Content-Type: application/json\" -d '{\"\"current_password\"\":\"\"password123\"\",\"\"new_password\"\":\"\"password123\"\"}')",
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(curl -s http://127.0.0.1:5000/login -X POST -H \"Content-Type: application/json\" -d '{\"\"username\"\":\"\"mango\"\",\"\"password\"\":\"\"fa@79\"\"}')"
+    ]
+  }
+}
